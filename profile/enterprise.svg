@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="354" viewBox="0 0 920 354" role="img" aria-labelledby="title desc">
+<title id="title">DXVIL Enterprise — One vision. Multiple industries. Endless possibilities.</title>
+<desc id="desc">Dark navy company banner with a faceted metallic blue shard and four divisions: IT Solutions, Artist Solutions, Creative Solutions and Digital Products.</desc>
+<defs>
+  <clipPath id="frame"><rect width="920" height="354" rx="8"/></clipPath>
+  <linearGradient id="hero" x1="0" x2="1" y1="0" y2=".4"><stop stop-color="#090e1a"/><stop offset=".63" stop-color="#080f19"/><stop offset="1" stop-color="#07131c"/></linearGradient>
+  <radialGradient id="atmosphere"><stop stop-color="#36e3d8" stop-opacity=".19"/><stop offset=".48" stop-color="#1b7786" stop-opacity=".10"/><stop offset="1" stop-color="#0b1720" stop-opacity="0"/></radialGradient>
+  <linearGradient id="metal" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0c1421"/><stop offset=".30" stop-color="#52606b"/><stop offset=".57" stop-color="#89939e"/><stop offset=".73" stop-color="#e3e7e5"/><stop offset=".80" stop-color="#707b84"/><stop offset="1" stop-color="#172735"/></linearGradient>
+  <linearGradient id="bevel" x1="0" y1=".2" x2="1" y2=".85"><stop stop-color="#131e2c"/><stop offset=".41" stop-color="#596773"/><stop offset=".72" stop-color="#afb7ba"/><stop offset="1" stop-color="#202c3b"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="1" x2=".9" y2="0"><stop stop-color="#06111f"/><stop offset=".3" stop-color="#101648"/><stop offset=".54" stop-color="#202bba"/><stop offset=".7" stop-color="#06258b"/><stop offset=".83" stop-color="#3265ff"/><stop offset="1" stop-color="#080d28"/></linearGradient>
+  <linearGradient id="blue2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090f24"/><stop offset=".6" stop-color="#182a9b"/><stop offset="1" stop-color="#02091a"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#1a475c"/><stop offset=".5" stop-color="#4fdaeb"/><stop offset="1" stop-color="#ddfef6"/></linearGradient>
+  <linearGradient id="fade"><stop offset="0" stop-color="#090e1a"/><stop offset=".42" stop-color="#090e1a" stop-opacity=".98"/><stop offset=".65" stop-color="#090e1a" stop-opacity=".18"/><stop offset="1" stop-color="#090e1a" stop-opacity="0"/></linearGradient>
+  <linearGradient id="reflection"><stop stop-color="#0b1823" stop-opacity="0"/><stop offset=".6" stop-color="#2953ea" stop-opacity=".24"/><stop offset=".85" stop-color="#63efdc" stop-opacity=".27"/><stop offset="1" stop-color="#0b1823" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="920" height="354" fill="#090e1a"/>
+<rect width="920" height="40" fill="#0c1321"/>
+<path d="M0 40H920" stroke="#2b394c"/>
+<!-- Website-inspired wordmark, reconstructed as editable vector geometry. -->
+<g transform="translate(28 9)" fill="#f1f2eb">
+ <path d="M0 21.5 9.2 0H15l11.5 16.3-5.3 5.2H0zm7.3-4.9h12.5L12 4.7z" fill-rule="evenodd"/>
+ <text x="33" y="14.8" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="-.75">DXVIL</text>
+ <text x="35" y="22" font-family="Inter,Arial,sans-serif" font-size="4.7" font-weight="700" letter-spacing="2.1">ENTERPRISE</text>
+</g>
+<text x="892" y="25" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#a3aebf">enterprise.dxvil.com</text>
+<rect x="0" y="41" width="920" height="209" fill="url(#hero)"/>
+<ellipse cx="760" cy="142" rx="230" ry="146" fill="url(#atmosphere)"/>
+<ellipse cx="751" cy="233" rx="197" ry="9" fill="url(#reflection)"/>
+<path d="M538 238H907" stroke="url(#reflection)" stroke-width="2"/>
+<!-- Faceted shard: entirely vector, no external imagery. -->
+<g stroke-linejoin="round" stroke-width=".65">
+ <path d="M445 232 912 42 856 118 829 154 744 185 645 207Z" fill="#050a14" stroke="#22394e"/>
+ <path d="M445 232 647 111 912 42 752 137 645 168Z" fill="url(#metal)" stroke="#899ba2"/>
+ <path d="M647 111 752 137 912 42" fill="none" stroke="#e1e9e9" stroke-opacity=".65"/>
+ <path d="M445 232 645 168 752 137 753 192 645 207Z" fill="url(#blue)" stroke="#163c83"/>
+ <path d="M752 137 912 42 842 128 753 192Z" fill="url(#bevel)" stroke="#8294a0"/>
+ <path d="M912 42 856 118 829 154 842 128Z" fill="#0b163e" stroke="#366bc2"/>
+ <path d="M842 128 856 118 829 154 753 192Z" fill="url(#blue)" stroke="#305cd5"/>
+ <path d="M645 168 682 191 753 192 645 207Z" fill="url(#blue2)" stroke="#2149a0"/>
+ <path d="M645 168 682 191 753 192" fill="none" stroke="#367aff" stroke-opacity=".75"/>
+ <path d="M445 232 645 207 753 192" fill="none" stroke="#43b0d1" stroke-opacity=".62"/>
+ <path d="M647 111 912 42" stroke="url(#edge)" stroke-width="1.7"/>
+ <path d="M753 192 842 128" stroke="#b4e8e8" stroke-opacity=".7"/>
+ <path d="M842 128 912 42" stroke="#61b4ff" stroke-opacity=".7"/>
+</g>
+<rect x="0" y="41" width="920" height="209" fill="url(#fade)"/>
+<g font-family="Inter Display,Inter,Arial,sans-serif" font-weight="700" font-size="43" letter-spacing="-2.1" fill="#f2f3ee">
+ <text x="28" y="92">One vision.</text>
+ <text x="28" y="135">Multiple industries.</text>
+ <text x="28" y="178" fill="#53efd3">Endless possibilities.</text>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-size="12.5" fill="#c7cdd5">
+ <text x="29" y="203">A parent organization working across technology, music,</text>
+ <text x="29" y="221">creative services and digital products.</text>
+</g>
+<path d="M0 250H920" stroke="#2a394b"/>
+<text x="28" y="272" fill="#f1f3ee" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="-.45">Our divisions</text>
+<text x="892" y="271" text-anchor="end" fill="#a1aec0" font-family="Inter,Arial,sans-serif" font-size="10">Independent brands. One ecosystem.</text>
+<g font-family="Inter,Arial,sans-serif">
+ <g transform="translate(28 282)"><rect width="209" height="55" rx="4" fill="#111a2a" stroke="#30445a"/><path d="M4 0H205" stroke="#46cabb"/><text x="11" y="17" font-family="monospace" font-size="9.3" fill="#53efd3">Technology</text><text x="11" y="34" fill="#f1f3ee" font-size="13.5" font-weight="600">IT Solutions</text><text x="11" y="47" fill="#a1aec0" font-size="9.5">Software &amp; infrastructure</text></g>
+ <g transform="translate(246 282)"><rect width="209" height="55" rx="4" fill="#111a2a" stroke="#30445a"/><path d="M4 0H205" stroke="#46cabb"/><text x="11" y="17" font-family="monospace" font-size="9.3" fill="#53efd3">Music &amp; entertainment</text><text x="11" y="34" fill="#f1f3ee" font-size="13.5" font-weight="600">Artist Solutions</text><text x="11" y="47" fill="#a1aec0" font-size="9.5">Music &amp; artist development</text></g>
+ <g transform="translate(464 282)"><rect width="209" height="55" rx="4" fill="#111a2a" stroke="#30445a"/><path d="M4 0H205" stroke="#46cabb"/><text x="11" y="17" font-family="monospace" font-size="9.3" fill="#53efd3">Design &amp; media</text><text x="11" y="34" fill="#f1f3ee" font-size="13.5" font-weight="600">Creative Solutions</text><text x="11" y="47" fill="#a1aec0" font-size="9.5">Brand identity &amp; visual media</text></g>
+ <g transform="translate(682 282)"><rect width="210" height="55" rx="4" fill="#111a2a" stroke="#30445a"/><path d="M4 0H206" stroke="#46cabb"/><text x="11" y="17" font-family="monospace" font-size="9.3" fill="#53efd3">Applications &amp; gaming</text><text x="11" y="34" fill="#f1f3ee" font-size="13.5" font-weight="600">Digital Products</text><text x="11" y="47" fill="#a1aec0" font-size="9.5">Apps &amp; experimental software</text></g>
+</g>
+</g><rect x=".5" y=".5" width="919" height="353" rx="7.5" fill="none" stroke="#29394a"/>
+</svg>
