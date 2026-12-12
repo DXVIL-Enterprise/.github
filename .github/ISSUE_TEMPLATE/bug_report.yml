@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible defect
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Product and version
+      description: Include the version or commit and the platform.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include relevant configuration with sensitive values removed.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Report security issues privately as described in the organization security policy.
